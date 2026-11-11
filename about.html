@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dce0d1">
+  <title>About | Farida Alimardanli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Farida Alimardanli, home">FA<span>.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html" aria-current="page">About</a>
+      <a href="projects.html">Projects</a>
+      <span class="nav-pending" title="Repository URL to be added">GitHub link pending</span>
+    </nav>
+  </header>
+
+  <main class="page-width page-main about-main">
+    <header class="page-heading">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> Notes about me</p>
+      <h1>About <span>Farida</span></h1>
+      <p class="page-lede">Education, personal interests, technical skills, and qualifications.</p>
+    </header>
+
+    <section class="content-section education-section" aria-labelledby="education-title">
+      <div class="section-heading">
+        <span class="section-index">01</span>
+        <h2 id="education-title">Education</h2>
+        <svg class="doodle-svg section-botanical-doodle" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M13 55C25 43 34 29 49 9" />
+          <path d="M23 45C13 47 9 42 10 34C18 34 23 38 23 45Z" />
+          <path d="M34 30C30 21 34 16 42 13C45 21 42 27 34 30Z" />
+          <path d="M44 17C43 10 46 6 52 4C54 10 51 15 44 17Z" />
+        </svg>
+      </div>
+      <article class="current-study paper-shadow">
+        <span class="study-stamp">Currently studying</span>
+        <div>
+          <h3>ADA University</h3>
+          <p>Electrical and Electronics Engineering <span class="text-separator">·</span> First-year student</p>
+        </div>
+        <span class="study-spark" aria-hidden="true">✳</span>
+      </article>
+      <ol class="education-timeline">
+        <li><span class="timeline-grade">Grades 10–11</span><div><h3>ADA School</h3><p>English section</p></div></li>
+        <li><span class="timeline-grade">Grades 7–9</span><div><h3>Landau School</h3><p>Russian section</p></div></li>
+        <li><span class="timeline-grade">Grades 1–6</span><div><h3>Ilyas Afandiyev Elite Gymnasium</h3><p>Russian section</p></div></li>
+      </ol>
+    </section>
+
+    <section class="content-section interests-section" aria-labelledby="interests-title">
+      <div class="section-heading">
+        <span class="section-index">02</span>
+        <h2 id="interests-title">Skills &amp; Interests</h2>
+      </div>
+      <h3 class="group-title">Personal Interests</h3>
+      <div class="scrapbook-grid interest-grid">
+        <article class="flip-card accent-coral">
+          <button class="card-trigger" type="button" aria-expanded="false" aria-controls="interest-music">
+            <span class="visual-placeholder visual-music interest-photo-frame"><img class="interest-photo-image" src="assets/images/music.jpg" alt="Collage illustration of headphones, a cassette tape, and musical notes"></span>
+            <span class="card-title">Music<svg class="doodle-icon doodle-rose" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M18 5v17" /><path d="m18 8 9-2v14" /><ellipse cx="14" cy="24" rx="4" ry="3" /><ellipse cx="23" cy="22" rx="4" ry="3" /></svg></span>
+            <span class="card-hint">Open note <span aria-hidden="true">＋</span></span>
+          </button>
+          <div class="card-reveal" id="interest-music" hidden><p>I listen to different genres, especially pop and rock, often while walking.</p></div>
+        </article>
+        <article class="flip-card accent-blue">
+          <button class="card-trigger" type="button" aria-expanded="false" aria-controls="interest-dramas">
+            <span class="visual-placeholder interest-photo-frame"><img class="interest-photo-image drama-interest-image" src="assets/images/chinese-drama.jpg" alt="Two women in ornate costumes against a red floral background"></span>
+            <span class="card-title">Chinese and Korean dramas<svg class="doodle-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 11h22v16H5Z" /><path d="m5 11 2-7 21 3-2 7" /><path d="m10 5 4 6m3-5 4 6m3-4 3 5" /><path d="M5 16h22m-17 4v3m7-3v3m7-3v3" /></svg></span>
+            <span class="card-hint">Open note <span aria-hidden="true">＋</span></span>
+          </button>
+          <div class="card-reveal" id="interest-dramas" hidden><p>I enjoy watching them to relax and escape reality.</p></div>
+        </article>
+        <article class="flip-card accent-yellow">
+          <button class="card-trigger" type="button" aria-expanded="false" aria-controls="interest-drawing">
+            <span class="visual-placeholder interest-photo-frame"><img class="interest-photo-image" src="assets/images/drawing.jpg" alt="Open sketchbook with character drawings"></span>
+            <span class="card-title">Drawing<svg class="doodle-icon doodle-rose" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="m7 23 14-15 5 5-15 14-6 2Z" /><path d="m18 11 5 5" /><path d="m7 23 5 5" /></svg></span>
+            <span class="card-hint">Open note <span aria-hidden="true">＋</span></span>
+          </button>
+          <div class="card-reveal" id="interest-drawing" hidden><p>I’ve enjoyed drawing since childhood, and I mostly sketch people.</p></div>
+        </article>
+        <article class="flip-card accent-green">
+          <button class="card-trigger" type="button" aria-expanded="false" aria-controls="interest-volleyball">
+            <span class="visual-placeholder interest-photo-frame"><img class="interest-photo-image" src="assets/images/volleyball.jpg" alt="Volleyball players reaching for the ball above the net"></span>
+            <span class="card-title">Volleyball<svg class="doodle-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="12" /><path d="M5 11c7 1 11 5 12 13M12 5c1 7 5 11 13 12M25 9c-6 4-9 10-8 18" /></svg></span>
+            <span class="card-hint">Open note <span aria-hidden="true">＋</span></span>
+          </button>
+          <div class="card-reveal" id="interest-volleyball" hidden><p>I enjoy playing with my family and friends, especially during summer.</p></div>
+        </article>
+      </div>
+
+      <h3 class="group-title technical-title">Technical Skills</h3>
+      <div class="scrapbook-grid skill-grid">
+        <article class="flip-card skill-card accent-blue">
+          <button class="card-trigger" type="button" aria-expanded="false" aria-controls="skill-html">
+            <span class="visual-placeholder skill-photo-frame"><img class="skill-photo-image" src="assets/images/html.jpg" alt="HTML5 logo"></span>
+            <span class="card-title">HTML<svg class="doodle-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 8h8m6 0h8M5 24h7m8 0h7M13 8v16m6-16v16" /><circle cx="4" cy="8" r="1.5" /><circle cx="28" cy="8" r="1.5" /><circle cx="4" cy="24" r="1.5" /><circle cx="28" cy="24" r="1.5" /></svg></span>
+            <span class="card-hint">Open rating <span aria-hidden="true">＋</span></span>
+          </button>
+          <div class="card-reveal skill-reveal" id="skill-html" hidden><p><strong>HTML</strong><span>Beginner · 4/5</span></p><span class="star-scale" role="img" aria-label="4 out of 5 stars"><span>★★★★</span><span class="empty-stars">★</span></span></div>
+        </article>
+        <article class="flip-card skill-card accent-coral">
+          <button class="card-trigger" type="button" aria-expanded="false" aria-controls="skill-sql">
+            <span class="visual-placeholder skill-photo-frame"><img class="skill-photo-image" src="assets/images/sql.jpg" alt="SQL database icon"></span>
+            <span class="card-title">SQL<svg class="doodle-icon doodle-rose" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="5" /><path d="M16 3v5m0 16v5M3 16h5m16 0h5M7 7l4 4m10 10 4 4m0-18-4 4m-10 10-4 4" /></svg></span>
+            <span class="card-hint">Open rating <span aria-hidden="true">＋</span></span>
+          </button>
+          <div class="card-reveal skill-reveal" id="skill-sql" hidden><p><strong>SQL</strong><span>Beginner · 3.5/5</span></p><span class="star-scale" role="img" aria-label="3.5 out of 5 stars"><span>★★★</span><span class="half-star">★</span><span class="empty-stars">★</span></span></div>
+        </article>
+        <article class="flip-card skill-card accent-yellow">
+          <button class="card-trigger" type="button" aria-expanded="false" aria-controls="skill-python">
+            <span class="visual-placeholder skill-photo-frame"><img class="skill-photo-image" src="assets/images/python.jpg" alt="Python logo"></span>
+            <span class="card-title">Python<svg class="doodle-icon doodle-rose" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M12 23h8a5 5 0 0 0 5-5v-2a5 5 0 0 0-5-5h-3V8a4 4 0 0 0-8 0v7" /><path d="M20 9h-8a5 5 0 0 0-5 5v2a5 5 0 0 0 5 5h3v3a4 4 0 0 0 8 0v-7" /><circle cx="13" cy="7" r=".8" /><circle cx="19" cy="25" r=".8" /></svg></span>
+            <span class="card-hint">Open rating <span aria-hidden="true">＋</span></span>
+          </button>
+          <div class="card-reveal skill-reveal" id="skill-python" hidden><p><strong>Python</strong><span>Beginner · 4/5</span></p><span class="star-scale" role="img" aria-label="4 out of 5 stars"><span>★★★★</span><span class="empty-stars">★</span></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section qualifications-section" aria-labelledby="qualifications-title">
+      <div class="section-heading">
+        <span class="section-index">03</span>
+        <h2 id="qualifications-title">Qualifications</h2>
+      </div>
+      <h3 class="group-title">Certificates &amp; Participation<svg class="doodle-svg qualification-stamp" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M8 5h24v30H8Z" stroke-dasharray="2 2" /><path d="m20 11 2.2 5 5.4.4-4.1 3.6 1.2 5.3-4.7-2.8-4.7 2.8 1.2-5.3-4.1-3.6 5.4-.4Z" /></svg></h3>
+      <div class="scrapbook-grid qualification-grid">
+        <article class="qualification-card paper-shadow">
+          <div class="photo-placeholder qualification-photo-frame"><img class="qualification-photo-image" src="assets/images/exchangeprogramme.jpg" alt="Emblem of Škola mezinárodních a veřejných vztahů Praha"></div>
+          <div class="qualification-copy"><p class="item-kicker">Exchange programme</p><h3>International Exchange Programme — Prague, Czech Republic</h3><p class="item-meta">Škola mezinárodních a veřejných vztahů Praha</p><p class="item-date">March 19–25, 2025</p><p>Participated in a seven-day international exchange programme and presented Azerbaijani culture.</p></div>
+          <span class="card-tape" aria-hidden="true"></span>
+        </article>
+        <article class="qualification-card paper-shadow">
+          <div class="photo-placeholder qualification-photo-frame"><img class="qualification-photo-image" src="assets/images/workshop.jpg" alt="Hand-drawn city plan from the Create Your Own City workshop"></div>
+          <div class="qualification-copy"><p class="item-kicker">Workshop</p><h3>Urban Planning Workshop — “Create Your Own City”</h3><p class="item-meta">ADA University, School of Design and Architecture</p><p class="item-date">February 17–19, 2026</p><p>Participated in a workshop where we designed and planned our own cities.</p></div>
+          <span class="card-tape" aria-hidden="true"></span>
+        </article>
+        <article class="qualification-card paper-shadow">
+          <div class="photo-placeholder qualification-photo-frame"><img class="qualification-photo-image" src="assets/images/summerschool.jpg" alt="School campus with a shaped tree in front"></div>
+          <div class="qualification-copy"><p class="item-kicker">Summer school</p><h3>“Speak Out” Summer School</h3><p class="item-meta">Summer Schools Azerbaijan</p><p class="item-date">2022</p><p>Attended an English-language summer school.</p></div>
+          <span class="card-tape" aria-hidden="true"></span>
+        </article>
+      </div>
+
+      <h3 class="group-title awards-title">Awards &amp; Achievements<svg class="doodle-svg qualification-stamp" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M8 5h24v30H8Z" stroke-dasharray="2 2" /><path d="m20 11 2.2 5 5.4.4-4.1 3.6 1.2 5.3-4.7-2.8-4.7 2.8 1.2-5.3-4.1-3.6 5.4-.4Z" /></svg></h3>
+      <div class="scrapbook-grid qualification-grid">
+        <article class="qualification-card paper-shadow">
+          <div class="photo-placeholder qualification-photo-frame"><img class="qualification-photo-image" src="assets/images/adaschool.jpg" alt="ADA School emblem"></div>
+          <div class="qualification-copy"><p class="item-kicker">Academic recognition</p><h3>Student of the Month — Best Academic Improvement Award</h3><p class="item-meta">ADA School</p><p class="item-date">October 2024</p><p>Recognized for best academic improvement.</p></div>
+          <span class="card-tape" aria-hidden="true"></span>
+        </article>
+        <article class="qualification-card paper-shadow">
+          <div class="photo-placeholder qualification-photo-frame"><img class="qualification-photo-image" src="assets/images/quiz.jpg" alt="Quiz illustration with question marks"></div>
+          <div class="qualification-copy"><p class="item-kicker">School quiz</p><h3>Winner of the “What? Where? When?” School Quiz</h3><p class="item-meta">Landau School</p><p class="item-date">Class 7NS</p><p>Winner of the school quiz.</p></div>
+          <span class="card-tape" aria-hidden="true"></span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Farida Alimardanli</span>
+    <span>Personal portfolio · SITE 1101</span>
+    <span class="footer-pending">GitHub repository link to be added</span>
+  </footer>
+</body>
+</html>

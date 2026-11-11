@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dce0d1">
+  <title>Projects | Farida Alimardanli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Farida Alimardanli, home">FA<span>.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="projects.html" aria-current="page">Projects</a>
+      <span class="nav-pending" title="Repository URL to be added">GitHub link pending</span>
+    </nav>
+  </header>
+
+  <main class="page-width page-main projects-main">
+    <header class="page-heading">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> Selected work</p>
+      <h1>Projects <span>&amp; experiments</span></h1>
+      <p class="page-lede">A scrapbook of class projects and things I’ve made.</p>
+      <svg class="doodle-svg project-circuit-doodle" viewBox="0 0 120 70" aria-hidden="true" focusable="false">
+        <path d="M5 18h20m32 0h18m20 0h20M5 50h20m32 0h18m20 0h20" />
+        <path d="M25 9h14c11 0 18 4 18 9s-7 9-18 9H25ZM25 41h14c11 0 18 4 18 9s-7 9-18 9H25Z" />
+        <circle cx="5" cy="18" r="2" /><circle cx="5" cy="50" r="2" />
+        <circle cx="115" cy="18" r="2" /><circle cx="115" cy="50" r="2" />
+      </svg>
+    </header>
+
+    <section class="project-carousel" aria-label="Project carousel" aria-roledescription="carousel">
+      <div class="carousel-topline">
+        <span class="carousel-note">Swipe or use the arrows</span>
+        <span class="carousel-count" aria-live="polite">1 of 3</span>
+      </div>
+      <div class="carousel-window" tabindex="0" aria-label="Project slides. Use the left and right arrow keys to navigate.">
+        <div class="carousel-track">
+          <article class="project-slide" aria-roledescription="slide" aria-label="1 of 3">
+            <div class="project-photo project-image-frame"><img class="project-photo-image" src="assets/images/project1.jpeg" alt="Breadboard circuit with yellow jumper wires and electronic components"></div>
+            <div class="project-copy">
+              <p class="item-kicker">Project 01</p>
+              <h2>Logic Gates</h2>
+              <p>I worked with my groupmates in the university laboratory to build AND, OR, and NOT logic gates and learn how they work.</p>
+            </div>
+            <span class="project-tape" aria-hidden="true"></span>
+          </article>
+          <article class="project-slide project-pending" aria-roledescription="slide" aria-label="2 of 3">
+            <div class="project-photo photo-hour" role="img" aria-label="Hour of Code project photo placeholder"><span class="placeholder-cross" aria-hidden="true">+</span><small>Photo to add after project</small></div>
+            <div class="project-copy">
+              <p class="item-kicker">Project 02</p>
+              <h2>Hour of Code</h2>
+              <p>Project description to be added after completion.</p>
+            </div>
+            <span class="project-tape" aria-hidden="true"></span>
+          </article>
+          <article class="project-slide project-pending" aria-roledescription="slide" aria-label="3 of 3">
+            <div class="project-photo photo-robotics" role="img" aria-label="Robotics project photo placeholder"><span class="placeholder-cross" aria-hidden="true">+</span><small>Photo to add after project</small></div>
+            <div class="project-copy">
+              <p class="item-kicker">Project 03</p>
+              <h2>Robotics</h2>
+              <p>Project description to be added after completion.</p>
+            </div>
+            <span class="project-tape" aria-hidden="true"></span>
+          </article>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-arrow" type="button" data-direction="previous" aria-label="Previous project" disabled><span aria-hidden="true">←</span></button>
+        <div class="carousel-dots" aria-label="Choose a project">
+          <button class="carousel-dot is-current" type="button" aria-label="Show project 1" aria-current="true"></button>
+          <button class="carousel-dot" type="button" aria-label="Show project 2"></button>
+          <button class="carousel-dot" type="button" aria-label="Show project 3"></button>
+        </div>
+        <button class="carousel-arrow" type="button" data-direction="next" aria-label="Next project"><span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Farida Alimardanli</span>
+    <span>Personal portfolio · SITE 1101</span>
+    <span class="footer-pending">GitHub repository link to be added</span>
+  </footer>
+</body>
+</html>
